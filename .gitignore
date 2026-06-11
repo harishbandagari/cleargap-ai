@@ -1,0 +1,22 @@
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Databases / vector store
+*.db
+chroma_db/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

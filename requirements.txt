@@ -1,0 +1,21 @@
+# ClearGap AI — Dependencies
+# AI-assisted Healthcare Quality Review System
+
+# Data validation
+pydantic>=2.5.0
+
+# Data processing
+pandas>=2.1.0
+
+# AI & LLM (used from Step 4 onward)
+openai>=1.30.0
+
+# Frontend (used from Step 2 onward)
+streamlit>=1.35.0
+
+# Utilities
+python-dotenv>=1.0.0
+
+# Added in Step 7 (Semantic Search + RAG):
+# chromadb>=0.5.0
+# langchain-openai>=0.3.0

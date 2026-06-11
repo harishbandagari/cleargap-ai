@@ -1,0 +1,177 @@
+[
+  {
+    "note_id": "NOTE-00001",
+    "member_id": "MBR-0031",
+    "note_date": "2025-03-07",
+    "author": "Dr. Cole",
+    "text": "Patient seen at Downtown Vision Center on March 07, 2025 for annual diabetic eye screening. Fundus exam performed; retina appears healthy."
+  },
+  {
+    "note_id": "NOTE-00002",
+    "member_id": "MBR-0044",
+    "note_date": "2025-11-25",
+    "author": "Dr. Hayes",
+    "text": "Patient seen at Metro Eye Associates on November 25, 2025 for annual diabetic eye screening. Fundus exam performed; retina appears healthy."
+  },
+  {
+    "note_id": "NOTE-00003",
+    "member_id": "MBR-0047",
+    "note_date": "2025-03-22",
+    "author": "Dr. Green",
+    "text": "On March 22, 2025, Donald underwent a comprehensive eye exam including dilated fundoscopy at Riverside Ophthalmology. Diabetic retinopathy screening negative."
+  },
+  {
+    "note_id": "NOTE-00004",
+    "member_id": "MBR-0061",
+    "note_date": "2025-05-16",
+    "author": "Dr. Green",
+    "text": "Ophthalmology note (May 16, 2025): retinal exam with dilation done at Metro Eye Associates. Mild background changes, continue current diabetes management."
+  },
+  {
+    "note_id": "NOTE-00005",
+    "member_id": "MBR-0089",
+    "note_date": "2025-10-15",
+    "author": "Dr. Hayes",
+    "text": "On October 15, 2025, Donald underwent a comprehensive eye exam including dilated fundoscopy at Metro Eye Associates. Diabetic retinopathy screening negative."
+  },
+  {
+    "note_id": "NOTE-00006",
+    "member_id": "MBR-0090",
+    "note_date": "2025-12-21",
+    "author": "Dr. Hayes",
+    "text": "Patient seen at Metro Eye Associates on December 21, 2025 for annual diabetic eye screening. Fundus exam performed; retina appears healthy."
+  },
+  {
+    "note_id": "NOTE-00007",
+    "member_id": "MBR-0125",
+    "note_date": "2025-04-09",
+    "author": "Dr. Green",
+    "text": "On April 09, 2025, Donna underwent a comprehensive eye exam including dilated fundoscopy at ClearSight Optometry. Diabetic retinopathy screening negative."
+  },
+  {
+    "note_id": "NOTE-00008",
+    "member_id": "MBR-0126",
+    "note_date": "2025-05-08",
+    "author": "Dr. Evans",
+    "text": "On May 08, 2025, Linda underwent a comprehensive eye exam including dilated fundoscopy at VisionCare Clinic. Diabetic retinopathy screening negative."
+  },
+  {
+    "note_id": "NOTE-00009",
+    "member_id": "MBR-0133",
+    "note_date": "2025-04-23",
+    "author": "Dr. Hayes",
+    "text": "Patient seen at ClearSight Optometry on April 23, 2025 for annual diabetic eye screening. Fundus exam performed; retina appears healthy."
+  },
+  {
+    "note_id": "NOTE-00010",
+    "member_id": "MBR-0141",
+    "note_date": "2025-01-24",
+    "author": "Dr. Foster",
+    "text": "Ashley completed a dilated retinal eye examination at Riverside Ophthalmology on January 24, 2025. No signs of diabetic retinopathy noted. Follow-up in 12 months."
+  },
+  {
+    "note_id": "NOTE-00011",
+    "member_id": "MBR-0035",
+    "note_date": "2025-09-30",
+    "author": "Dr. Green",
+    "text": "Follow-up for seasonal allergies. Prescribed antihistamine. Joseph to return if symptoms persist."
+  },
+  {
+    "note_id": "NOTE-00012",
+    "member_id": "MBR-0090",
+    "note_date": "2025-05-07",
+    "author": "Dr. Hayes",
+    "text": "Jessica seen for lower back pain after lifting. Advised rest and OTC analgesics. Physical therapy referral provided."
+  },
+  {
+    "note_id": "NOTE-00013",
+    "member_id": "MBR-0031",
+    "note_date": "2025-03-21",
+    "author": "Dr. Evans",
+    "text": "Follow-up for seasonal allergies. Prescribed antihistamine. Mary to return if symptoms persist."
+  },
+  {
+    "note_id": "NOTE-00014",
+    "member_id": "MBR-0046",
+    "note_date": "2025-02-27",
+    "author": "Dr. Adams",
+    "text": "Medication review completed for Dorothy. Refilled current prescriptions. Reviewed adherence; no changes needed."
+  },
+  {
+    "note_id": "NOTE-00015",
+    "member_id": "MBR-0138",
+    "note_date": "2025-11-11",
+    "author": "Dr. Adams",
+    "text": "Follow-up for seasonal allergies. Prescribed antihistamine. Dorothy to return if symptoms persist."
+  },
+  {
+    "note_id": "NOTE-00016",
+    "member_id": "MBR-0101",
+    "note_date": "2025-04-16",
+    "author": "Dr. Bell",
+    "text": "Ashley presented for an annual wellness visit. Vitals stable. Discussed diet and exercise. No acute concerns."
+  },
+  {
+    "note_id": "NOTE-00017",
+    "member_id": "MBR-0136",
+    "note_date": "2025-11-01",
+    "author": "Dr. Adams",
+    "text": "Medication review completed for Lisa. Refilled current prescriptions. Reviewed adherence; no changes needed."
+  },
+  {
+    "note_id": "NOTE-00018",
+    "member_id": "MBR-0033",
+    "note_date": "2025-11-03",
+    "author": "Dr. Adams",
+    "text": "Follow-up for seasonal allergies. Prescribed antihistamine. Susan to return if symptoms persist."
+  },
+  {
+    "note_id": "NOTE-00019",
+    "member_id": "MBR-0058",
+    "note_date": "2025-01-23",
+    "author": "Dr. Green",
+    "text": "Medication review completed for Margaret. Refilled current prescriptions. Reviewed adherence; no changes needed."
+  },
+  {
+    "note_id": "NOTE-00020",
+    "member_id": "MBR-0001",
+    "note_date": "2025-04-30",
+    "author": "Dr. Diaz",
+    "text": "Joseph presented for an annual wellness visit. Vitals stable. Discussed diet and exercise. No acute concerns."
+  },
+  {
+    "note_id": "NOTE-00021",
+    "member_id": "MBR-0006",
+    "note_date": "2025-03-13",
+    "author": "Dr. Evans",
+    "text": "Follow-up for seasonal allergies. Prescribed antihistamine. Jessica to return if symptoms persist."
+  },
+  {
+    "note_id": "NOTE-00022",
+    "member_id": "MBR-0077",
+    "note_date": "2025-10-22",
+    "author": "Dr. Foster",
+    "text": "Andrew reports mild cough and congestion. Likely viral URI. Supportive care recommended."
+  },
+  {
+    "note_id": "NOTE-00023",
+    "member_id": "MBR-0119",
+    "note_date": "2025-11-03",
+    "author": "Dr. Foster",
+    "text": "Follow-up for seasonal allergies. Prescribed antihistamine. Mark to return if symptoms persist."
+  },
+  {
+    "note_id": "NOTE-00024",
+    "member_id": "MBR-0140",
+    "note_date": "2025-06-04",
+    "author": "Dr. Cole",
+    "text": "Margaret reports mild cough and congestion. Likely viral URI. Supportive care recommended."
+  },
+  {
+    "note_id": "NOTE-00025",
+    "member_id": "MBR-0109",
+    "note_date": "2025-04-24",
+    "author": "Dr. Green",
+    "text": "Daniel seen for lower back pain after lifting. Advised rest and OTC analgesics. Physical therapy referral provided."
+  }
+]

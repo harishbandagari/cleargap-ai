@@ -1,0 +1,83 @@
+encounter_id,member_id,service_type,service_date,systolic,diastolic,provider
+ENC-00001,MBR-0005,BloodPressureReading,2025-07-24,129,83,Dr. Hayes
+ENC-00002,MBR-0007,Mammogram,2024-07-10,,,Dr. Hayes
+ENC-00003,MBR-0008,Mammogram,2025-01-11,,,Dr. Evans
+ENC-00004,MBR-0008,BloodPressureReading,2025-11-05,143,97,Dr. Cole
+ENC-00005,MBR-0010,RetinalEyeExam,2025-06-01,,,Metro Eye Associates
+ENC-00006,MBR-0010,BloodPressureReading,2025-08-16,146,102,Dr. Foster
+ENC-00007,MBR-0011,Mammogram,2024-12-27,,,Dr. Green
+ENC-00008,MBR-0012,Mammogram,2024-02-28,,,Dr. Bell
+ENC-00009,MBR-0013,Mammogram,2025-02-19,,,Dr. Foster
+ENC-00010,MBR-0013,BloodPressureReading,2025-03-15,146,91,Dr. Hayes
+ENC-00011,MBR-0014,RetinalEyeExam,2025-07-16,,,Downtown Vision Center
+ENC-00012,MBR-0017,BloodPressureReading,2025-07-10,132,81,Dr. Hayes
+ENC-00013,MBR-0018,BloodPressureReading,2025-07-23,134,81,Dr. Foster
+ENC-00014,MBR-0019,Mammogram,2024-09-12,,,Dr. Bell
+ENC-00015,MBR-0020,RetinalEyeExam,2025-10-15,,,VisionCare Clinic
+ENC-00016,MBR-0020,Mammogram,2024-09-23,,,Dr. Hayes
+ENC-00017,MBR-0021,Mammogram,2024-05-18,,,Dr. Bell
+ENC-00018,MBR-0023,BloodPressureReading,2025-06-03,135,79,Dr. Cole
+ENC-00019,MBR-0024,RetinalEyeExam,2025-07-05,,,Downtown Vision Center
+ENC-00020,MBR-0024,Mammogram,2024-07-24,,,Dr. Cole
+ENC-00021,MBR-0025,BloodPressureReading,2025-10-21,129,87,Dr. Foster
+ENC-00022,MBR-0026,Mammogram,2025-07-18,,,Dr. Cole
+ENC-00023,MBR-0028,RetinalEyeExam,2025-09-03,,,Downtown Vision Center
+ENC-00024,MBR-0029,BloodPressureReading,2025-03-06,136,72,Dr. Foster
+ENC-00025,MBR-0031,Mammogram,2024-02-26,,,Dr. Bell
+ENC-00026,MBR-0033,Mammogram,2024-11-07,,,Dr. Cole
+ENC-00027,MBR-0033,BloodPressureReading,2025-09-23,148,96,Dr. Evans
+ENC-00028,MBR-0035,RetinalEyeExam,2025-11-22,,,Downtown Vision Center
+ENC-00029,MBR-0035,BloodPressureReading,2025-02-17,160,99,Dr. Cole
+ENC-00030,MBR-0036,BloodPressureReading,2025-10-16,123,80,Dr. Adams
+ENC-00031,MBR-0037,RetinalEyeExam,2025-01-24,,,Downtown Vision Center
+ENC-00032,MBR-0043,Mammogram,2024-08-03,,,Dr. Green
+ENC-00033,MBR-0047,BloodPressureReading,2025-06-13,122,80,Dr. Foster
+ENC-00034,MBR-0050,RetinalEyeExam,2025-05-04,,,Riverside Ophthalmology
+ENC-00035,MBR-0051,RetinalEyeExam,2025-05-29,,,Riverside Ophthalmology
+ENC-00036,MBR-0053,BloodPressureReading,2025-06-17,146,104,Dr. Foster
+ENC-00037,MBR-0054,BloodPressureReading,2025-09-13,134,84,Dr. Evans
+ENC-00038,MBR-0055,BloodPressureReading,2025-08-23,130,86,Dr. Diaz
+ENC-00039,MBR-0058,Mammogram,2024-12-27,,,Dr. Adams
+ENC-00040,MBR-0060,Mammogram,2025-05-21,,,Dr. Hayes
+ENC-00041,MBR-0062,Mammogram,2024-02-22,,,Dr. Diaz
+ENC-00042,MBR-0062,BloodPressureReading,2025-08-19,130,86,Dr. Evans
+ENC-00043,MBR-0066,BloodPressureReading,2025-01-24,134,71,Dr. Adams
+ENC-00044,MBR-0069,Mammogram,2024-12-07,,,Dr. Hayes
+ENC-00045,MBR-0070,RetinalEyeExam,2025-11-10,,,Metro Eye Associates
+ENC-00046,MBR-0070,BloodPressureReading,2025-06-03,164,104,Dr. Foster
+ENC-00047,MBR-0074,BloodPressureReading,2025-08-02,128,73,Dr. Evans
+ENC-00048,MBR-0077,BloodPressureReading,2025-10-23,126,88,Dr. Diaz
+ENC-00049,MBR-0078,BloodPressureReading,2025-11-19,123,86,Dr. Green
+ENC-00050,MBR-0079,Mammogram,2025-11-28,,,Dr. Diaz
+ENC-00051,MBR-0084,BloodPressureReading,2025-01-10,144,94,Dr. Hayes
+ENC-00052,MBR-0085,BloodPressureReading,2025-09-14,124,83,Dr. Hayes
+ENC-00053,MBR-0089,BloodPressureReading,2025-10-07,135,80,Dr. Foster
+ENC-00054,MBR-0091,BloodPressureReading,2025-12-27,127,79,Dr. Diaz
+ENC-00055,MBR-0093,BloodPressureReading,2025-10-14,133,81,Dr. Evans
+ENC-00056,MBR-0096,BloodPressureReading,2025-07-22,135,82,Dr. Foster
+ENC-00057,MBR-0099,BloodPressureReading,2025-08-15,143,96,Dr. Evans
+ENC-00058,MBR-0100,RetinalEyeExam,2025-10-15,,,Metro Eye Associates
+ENC-00059,MBR-0100,Mammogram,2025-09-22,,,Dr. Diaz
+ENC-00060,MBR-0100,BloodPressureReading,2025-11-23,157,94,Dr. Diaz
+ENC-00061,MBR-0102,RetinalEyeExam,2025-03-12,,,VisionCare Clinic
+ENC-00062,MBR-0109,BloodPressureReading,2025-11-30,156,98,Dr. Diaz
+ENC-00063,MBR-0113,BloodPressureReading,2025-08-02,119,75,Dr. Cole
+ENC-00064,MBR-0114,RetinalEyeExam,2025-07-23,,,Riverside Ophthalmology
+ENC-00065,MBR-0117,RetinalEyeExam,2025-11-25,,,Downtown Vision Center
+ENC-00066,MBR-0118,BloodPressureReading,2025-09-16,145,104,Dr. Hayes
+ENC-00067,MBR-0122,BloodPressureReading,2025-08-23,151,93,Dr. Evans
+ENC-00068,MBR-0125,Mammogram,2024-03-29,,,Dr. Green
+ENC-00069,MBR-0128,RetinalEyeExam,2025-10-21,,,VisionCare Clinic
+ENC-00070,MBR-0132,RetinalEyeExam,2025-03-02,,,Riverside Ophthalmology
+ENC-00071,MBR-0132,BloodPressureReading,2025-12-20,134,79,Dr. Bell
+ENC-00072,MBR-0134,Mammogram,2025-09-12,,,Dr. Foster
+ENC-00073,MBR-0135,BloodPressureReading,2025-12-07,133,87,Dr. Diaz
+ENC-00074,MBR-0136,BloodPressureReading,2025-02-11,160,104,Dr. Hayes
+ENC-00075,MBR-0137,RetinalEyeExam,2025-10-08,,,Downtown Vision Center
+ENC-00076,MBR-0137,BloodPressureReading,2025-09-24,123,80,Dr. Hayes
+ENC-00077,MBR-0138,Mammogram,2024-07-29,,,Dr. Hayes
+ENC-00078,MBR-0139,Mammogram,2025-06-06,,,Dr. Hayes
+ENC-00079,MBR-0139,BloodPressureReading,2025-08-22,134,83,Dr. Adams
+ENC-00080,MBR-0140,BloodPressureReading,2025-01-12,150,102,Dr. Green
+ENC-00081,MBR-0147,Mammogram,2025-01-26,,,Dr. Hayes
+ENC-00082,MBR-0148,RetinalEyeExam,2025-12-16,,,Downtown Vision Center
